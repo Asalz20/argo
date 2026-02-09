@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  @apply bg-charcoal text-limestone font-body;
+}
+
+::selection {
+  background-color: #8A6A3E;
+  color: #F4F3EF;
+}
